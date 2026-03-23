@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life Assistant AI</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+  
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-dot"></div>
+        <div class="brand-copy">
+          <h1>The Autonomous Life-Load Engine</h1>
+          <p id="status-text">AI Agent Online</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" title="Toggle Light/Dark">🌓</button>
+        <button id="exportChat" class="icon-btn" title="Export Chat">📥</button>
+        <button id="clearChat" class="icon-btn" title="Clear Conversation">🗑️</button>
+      </div>
+    </header>
+
+    <section id="chat" class="chat-pane" aria-live="polite"></section>
+
+    <form id="composer" class="composer" autocomplete="off">
+      <input id="message" name="message" type="text" placeholder="Ask me anything..." maxlength="1200" required>
+      <button id="sendBtn" type="submit">
+        <span>Send</span>
+      </button>
+    </form>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
